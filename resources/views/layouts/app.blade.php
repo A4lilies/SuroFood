@@ -3,12 +3,12 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{$pageTitle ?? 'SuroFood' - Surabaya Food Rescue' }}</title>
+       <title>{{ $pageTitle ?? 'SuroFood' }} - Surabaya Food Rescue</title>
         @vite('resources/sass/app.scss')
         @stack('styles')
     </head>
     <body class="bg-light">
-        @include('layouts.navbar')
+        @include('layouts.nav')
 
         <main class="container py-4">
             @if(session('success'))
