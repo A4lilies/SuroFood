@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ClaimController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('auth')->group(function () {
@@ -14,4 +15,3 @@ Route::middleware('auth')->group(function () {
         Route::get('/data', [ClaimController::class, 'getData'])->name('data');
     });
 });
-
